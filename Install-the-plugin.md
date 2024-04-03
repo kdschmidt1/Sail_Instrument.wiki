@@ -11,7 +11,7 @@ this will include the `numpy` and `scipy` package
 
 ## Manually
 
-by downloading the Sail_Instrument code as a zip and unzip the `Sail_Instrument`-Folder into the directory `/home/pi/avnav/data/plugins/Sail_Instrument`.
+Download the Sail_Instrument repository as a zip and unzip the `Sail_Instrument`-Folder into the directory `/home/pi/avnav/data/plugins/Sail_Instrument`.
 If the directory does not exist just create it. On a standard Linux system (not raspberry pi) the directory will be `/home/(user)/avnav/plugins/Sail_Instrument`.
 
 If not already present, you have additionally to install the `numpy` and `scipy` packages with:
