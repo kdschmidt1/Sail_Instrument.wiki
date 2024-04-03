@@ -1,6 +1,6 @@
 ## Installation
 
-You can install the plugin either by using the Debian-Package:
+## You can install the plugin either by using the Debian-Package:
 
 Download the package provided in the releases section [Sail_Instrument](https://github.com/kdschmidt1/Sail_Instrument/releases) or build your own package using `buildPackage.sh` (requires a linux machine with docker installed). Install the package using the command
 
