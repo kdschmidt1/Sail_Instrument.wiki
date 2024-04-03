@@ -24,5 +24,4 @@ If not already present, you have additionally to install the `numpy` and `scipy`
 The plugin is copying the files `polar.json` and `heel.json` to the viewer-section of your data-directory (normally `/home/pi/avnav/user/viewer/`) with the first run.
 You can download/upload/delete/edit/view the files using the [The Files/Download Page](https://www.wellenvogel.net/software/avnav/docs/userdoc/downloadpage.html?lang=en) page, going to the [User Files Section](https://www.wellenvogel.net/software/avnav/docs/userdoc/downloadpage.html?lang=en#h3:UserFiles).
 
-With this procedure the internal name of the plugin will be `user-Sail_Instrument`.
 
