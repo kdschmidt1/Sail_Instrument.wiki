@@ -1,6 +1,6 @@
 ## Installation
 
-## You can install the plugin either by using the Debian-Package:
+## Using the Debian-Package:
 
 Download the package provided in the releases section [Sail_Instrument](https://github.com/kdschmidt1/Sail_Instrument/releases) or build your own package using `buildPackage.sh` (requires a linux machine with docker installed). Install the package using the command
 
@@ -9,7 +9,7 @@ sudo apt install /path/to/avnav-sail_instrument-plugin_xxxx.deb
  ```
 this will include the `numpy` and `scipy` package
 
-OR manually
+## Manually
 
 by downloading the Sail_Instrument code as a zip and unzip the `Sail_Instrument`-Folder into the directory `/home/pi/avnav/data/plugins/Sail_Instrument`.
 If the directory does not exist just create it. On a standard Linux system (not raspberry pi) the directory will be `/home/(user)/avnav/plugins/Sail_Instrument`.
